@@ -1,0 +1,5 @@
+Comandos de bash:
+
+mkdir: Cria um novo diretório no caminho especificado pelo utilizador
+ls: Lista os elementos que estão dentro do diretório especificado pelo utilizador
+cd: Muda a localização do terminal para o diretório especificado pelo utilizador
