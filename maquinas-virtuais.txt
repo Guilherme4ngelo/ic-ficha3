@@ -1,0 +1,4 @@
+hostname: indica o nome da máquina host
+lsblk: discos e partições da máquina
+df -h: sistema de ficheiros
+
